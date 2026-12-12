@@ -123,3 +123,12 @@ This project was built to understand fundamental concepts in multimodal AI engin
 ## 📄 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🤝 Connect
+
+I am Mitadru Deb, a Data Analyst working with Python, SQL, Power BI and Generative AI. Feedback and questions are welcome.
+
+- LinkedIn: [linkedin.com/in/mitadrudeb](https://www.linkedin.com/in/mitadrudeb/)
+- GitHub: [github.com/mitadrudeb](https://github.com/mitadrudeb)
